@@ -1,0 +1,26 @@
+{
+  "name": "3.-libary-management-system",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaishnavimali0725/library-management-system.git"
+  },
+  "author": "Vaishnavi Mali",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vaishnavimali0725/library-management-system/issues"
+  },
+  "homepage": "https://github.com/vaishnavimali0725/library-management-system#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John",
+      "surname": "Doe",
+      "email": "john@gmail.com",
+      "issuedBook": "Java Programming",
+      "issuedDate": "04/01/2022",
+      "returnDate": "05/01/2022",
+      "subscriptionType": "Premium",
+      "subscriptionDate": "04/01/2022"
+    },
+    {
+      "id": 2,
+      "name": "Emma",
+      "surname": "Watson",
+      "email": "emma@gmail.com",
+      "issuedBook": "Python Basics",
+      "issuedDate": "06/01/2022",
+      "returnDate": "10/01/2022",
+      "subscriptionType": "Standard",
+      "subscriptionDate": "05/01/2022"
+    },
+    {
+      "id": 3,
+      "name": "Liam",
+      "surname": "Smith",
+      "email": "liam@gmail.com",
+      "issuedBook": "Web Development",
+      "issuedDate": "07/01/2022",
+      "returnDate": "12/01/2022",
+      "subscriptionType": "Premium",
+      "subscriptionDate": "06/01/2022"
+    }
+  ]
+}
